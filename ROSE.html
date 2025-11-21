@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rosé - BLACKPINK</title>
+<style>
+/* ===== ESTILOS GENERALES ===== */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ffe6f0, #ffd1e0, #ffb3cc); /* rosa clarito degradado */
+  color: #000; /* texto en negro */
+  text-align: center;
+  background-attachment: fixed;
+}
+
+header {
+  background: linear-gradient(90deg, #ffb3cc, #ff99bb);
+  padding: 20px;
+  box-shadow: 0 0 20px #ff99bb;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.3em;
+  letter-spacing: 2px;
+  color: #000; /* título negro */
+  text-shadow: 0 0 5px #ffcccc;
+}
+
+/* ===== CARRUSEL ===== */
+.carrusel {
+  position: relative;
+  width: 100%;
+  max-width: 800px;
+  height: 400px;
+  margin: 40px auto;
+  overflow: hidden;
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(255, 153, 204, 0.6);
+}
+
+.carrusel img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  animation: cambio 16s infinite;
+  
+}
+
+.carrusel img:nth-child(1) { animation-delay: 0s; }
+.carrusel img:nth-child(2) { animation-delay: 4s; }
+.carrusel img:nth-child(3) { animation-delay: 8s; }
+.carrusel img:nth-child(4) { animation-delay: 12s; }
+
+@keyframes autoSlide{
+  0% { transform: translateX(0%); }
+  33% { transform: translateX(-100%);}
+  66% { transform: translateX(-300%);}
+  100% { transform: translateX(0%); }
+}
+
+
+
+
+@keyframes cambio {
+  0% { opacity: 1; }
+  45% { opacity: 0; }
+  55% { opacity: 0; }
+  
+  100% { opacity: 1; }
+}
+
+/* ===== SECCIÓN DE INFORMACIÓN ===== */
+section {
+  width: 80%;
+  max-width: 900px;
+  margin: 30px auto;
+  background: linear-gradient(135deg, rgba(255, 182, 193, 0.15), rgba(255, 204, 229, 0.15));
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 0 25px rgba(255, 182, 193, 0.5);
+}
+
+section h2 {
+  color: #000; /* títulos negros */
+  margin-bottom: 10px;
+}
+
+section p {
+  line-height: 1.6;
+  font-size: 1.1em;
+  color: #000; /* párrafos negros */
+}
+
+/* ===== GALERÍA DE FOTOS ===== */
+.galeria {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.galeria img {
+  width: 200px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 15px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.galeria img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px #ff99cc;
+}
+
+/* ===== VIDEO ===== */
+.video {
+  margin: 40px auto;
+}
+
+video {
+  width: 80%;
+  max-width: 700px;
+  border-radius: 15px;
+  box-shadow: 0 0 30px rgba(255, 182, 193, 0.6);
+}
+
+/* ===== BOTÓN VOLVER ===== */
+.volver {
+  display: inline-block;
+  margin: 40px auto;
+  text-decoration: none;
+  padding: 12px 25px;
+  background: linear-gradient(90deg, #ff99cc, #ffb3cc);
+  color: #000; /* texto negro en botón */
+  border-radius: 50px;
+  box-shadow: 0 0 12px #ffb3cc;
+  transition: background 0.3s, transform 0.3s;
+}
+
+.volver:hover {
+  background: linear-gradient(90deg, #ffb3cc, #ffd1e0);
+  transform: scale(1.1);
+  color: #000;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Rosé - BLACKPINK</h1>
+</header>
+
+<!-- Carrusel de fotos -->
+
+<div class="carrusel">
+  <img src="rose1.jpg" alt="Rosé 1">
+  <img src="rose2.jpg" alt="Rosé 2">
+  <img src="rose3.jpg" alt="Rosé 3">
+  <img src="rose4.jpg" alt="Rosé 4">
+</div>
+
+<!-- Descripción -->
+<section>
+  <h2>Biografía y Logros</h2>
+  <p>
+    Park Chaeyoung, conocida artísticamente como <strong>Rosé</strong>, nació el 11 de febrero de 1997 en Nueva Zelanda y creció en Australia.  
+    Es vocalista principal y guitarrista del grupo BLACKPINK bajo YG Entertainment.  
+    Debutó el 8 de agosto de 2016 junto a sus compañeras Jisoo, Jennie y Lisa.
+  </p>
+  <p>
+    Rosé es reconocida por su voz única, suave y poderosa, además de su talento en instrumentos y composición.  
+    En 2021 debutó como solista con el álbum <strong>“R”</strong>, cuyo sencillo principal <strong>“On The Ground”</strong> fue un éxito mundial.
+  </p>
+  <p><em>Logros destacados:</em>  
+    - Récord Guinness por el video debut solista más visto en 24 horas.  
+    - Artista coreana en solitario con más reproducciones en Spotify en un solo día.  
+    - Embajadora global de Yves Saint Laurent y Tiffany & Co.
+  </p>
+</section>
+
+<!-- Galería de imágenes -->
+<div class="galeria">
+  <img src="rose5.jpg" alt="Rosé Yves Saint Laurent">
+  <img src="rose6.jpg" alt="Rosé R Album">
+  <img src="rose7.jpg" alt="Rosé Performance">
+  <img src="rose8.jpg" alt="Rosé BLACKPINK">
+</div>
+
+<!-- Video -->
+<div class="video">
+  <h2>Video musical: APT</h2>
+  <video controls>
+    <source src="APT.mp4" type="video/mp4">
+    Tu navegador no soporta el video.
+  </video>
+</div>
+
+<!-- Botón para volver al inicio -->
+<a href="kpop2.html" class="volver">← Volver al inicio</a>
+
+</body>
+</html>

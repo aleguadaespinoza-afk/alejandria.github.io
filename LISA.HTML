@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lisa - BLACKPINK</title>
+<style>
+/* ===== ESTILOS GENERALES ===== */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(180deg, #000000, #444444, #bfbfbf);
+  color: #fff;
+  text-align: center;
+  background-attachment: fixed;
+}
+
+header {
+  background-color: rgba(200, 200, 200, 0.2);
+  padding: 20px;
+  box-shadow: 0 0 15px rgba(192,192,192,0.8);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.3em;
+  letter-spacing: 2px;
+  color: #e0e0e0;
+  text-shadow: 0 0 10px #aaa;
+}
+
+/* ===== CARRUSEL ===== */
+.carrusel {
+  position: relative;
+  width: 80%;
+  max-width: 800px;
+  height: 400px;
+  margin: 40px auto;
+  overflow: hidden;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.6);
+}
+
+.carrusel img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  position: relative;
+  opacity: 0;
+  animation: cambio 16s infinite;
+  transition: opacity 1s ease-in-out;
+}
+
+.carrusel img:nth-child(1) { animation-delay: 0s; }
+.carrusel img:nth-child(2) { animation-delay: 4s; }
+.carrusel img:nth-child(3) { animation-delay: 8s; }
+.carrusel img:nth-child(4) { animation-delay: 12s; }
+
+@keyframes cambio {
+  0% { opacity: 0; }
+  10% { opacity: 1; }
+  25% { opacity: 1; }
+  35% { opacity: 0; }
+  100% { opacity: 0; }
+}
+
+/* ===== SECCIÓN DE INFORMACIÓN ===== */
+section {
+  width: 80%;
+  max-width: 900px;
+  margin: 30px auto;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.4);
+}
+
+section h2 {
+  color: #dcdcdc;
+  margin-bottom: 10px;
+}
+
+section p {
+  line-height: 1.6;
+  font-size: 1.1em;
+  color: #f1f1f1;
+}
+
+/* ===== GALERÍA DE FOTOS ===== */
+.galeria {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.galeria img {
+  width: 200px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 15px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.galeria img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(200, 200, 200, 0.9);
+}
+
+/* ===== VIDEO ===== */
+.video {
+  margin: 40px auto;
+}
+
+video {
+  width: 80%;
+  max-width: 700px;
+  border-radius: 15px;
+  box-shadow: 0 0 25px rgba(200, 200, 200, 0.6);
+  margin-bottom: 30px;
+}
+
+/* ===== BOTÓN VOLVER ===== */
+.volver {
+  display: inline-block;
+  margin: 40px auto;
+  text-decoration: none;
+  padding: 12px 25px;
+  background: linear-gradient(90deg, #555, #aaa);
+  color: white;
+  border-radius: 50px;
+  box-shadow: 0 0 10px #ccc;
+  transition: background 0.3s, transform 0.3s;
+}
+
+.volver:hover {
+  background: linear-gradient(90deg, #888, #d0d0d0);
+  transform: scale(1.1);
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Lisa - BLACKPINK</h1>
+</header>
+
+<!-- Carrusel de fotos -->
+<div class="carrusel">
+  <img src="lisa1.jpg" alt="Lisa 1">
+  <img src="lisa2.jpg" alt="Lisa 2">
+  <img src="lisa3.jpg" alt="Lisa 3">
+  <img src="lisa4.jpg" alt="Lisa 4">
+</div>
+
+<!-- Descripción -->
+<section>
+  <h2>Biografía y Logros</h2>
+  <p>
+    Lalisa Manoban, conocida como <strong>Lisa</strong>, nació el 27 de marzo de 1997 en Tailandia.  
+    Es rapera, bailarina y modelo del grupo BLACKPINK bajo YG Entertainment.  
+    Lisa fue la primera miembro extranjera del grupo y debutó el 8 de agosto de 2016.
+  </p>
+  <p>
+    Reconocida como una de las mejores bailarinas del K-pop, Lisa es admirada por su carisma y precisión en el escenario.  
+    En 2021 lanzó su exitoso álbum en solitario <strong>“LALISA”</strong>, el cual rompió récords de visualizaciones en YouTube y ventas globales.
+  </p>
+  <p><em>Logros destacados:</em>  
+    - Artista femenina con el video debut más visto en 24 horas (“LALISA”).  
+    - Ganadora de múltiples premios internacionales.  
+    - Embajadora global de Celine, MAC y Bulgari.
+  </p>
+</section>
+
+<!-- Galería de imágenes -->
+<div class="galeria">
+  <img src="lisa5.jpg" alt="Lisa estilo Celine">
+  <img src="lisa6.jpg" alt="Lisa LALISA">
+  <img src="lisa7.jpg" alt="Lisa Performance">
+  <img src="lisa8.jpg" alt="Lisa BLACKPINK">
+</div>
+
+<!-- Videos -->
+<div class="video">
+  <h2>Video musical: ROCKSTRAR</h2>
+  <video controls>
+    <source src="rockstrar.mp4" type="video/mp4">
+    Tu navegador no soporta el video.
+  </video>
+</div>
+
+<div class="video">
+  <h2>Video musical: MONEY</h2>
+  <video controls>
+    <source src="money.mp4" type="video/mp4">
+    Tu navegador no soporta el video.
+  </video>
+</div>
+
+<!-- Botón para volver al inicio -->
+<a href="kpop2.html" class="volver">← Volver al inicio</a>
+
+</body>
+</html>
+por q amar no es simplemente quedarse es amar es elegir quedarse una y otravez

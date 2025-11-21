@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jisoo - BLACKPINK</title>
+<style>
+/* ===== ESTILOS GENERALES ===== */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(180deg, #e6e6fa, #d8bfff, #cfa3ff); /* lavanda / morado clarito */
+  color: #fff;
+  text-align: center;
+  background-attachment: fixed;
+}
+
+header {
+  background-color: rgba(180, 150, 255, 0.3);
+  padding: 20px;
+  box-shadow: 0 0 15px #fff;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.3em;
+  letter-spacing: 2px;
+  color: #f3e5ff;
+  text-shadow: 0 0 10px #cfa3ff;
+}
+
+/* ===== CARRUSEL ===== */
+.carrusel {
+  position: relative;
+  width: 90%;
+  max-width: 800px;
+  height: 400px;
+  margin: 40px auto;
+  overflow: hidden;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(200, 180, 255, 0.7);
+}
+
+.carrusel img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  /*position: absolute;*/
+  opacity: 0;
+  animation: cambio 16s infinite;
+  transition: opacity 1s ease-in-out;
+  position: relative;
+}
+
+.carrusel img:nth-child(1) { animation-delay: 0s; }
+.carrusel img:nth-child(2) { animation-delay: 2s; }
+.carrusel img:nth-child(3) { animation-delay: 4s; }
+.carrusel img:nth-child(4) { animation-delay: 8s; }
+
+@keyframes autoSlide{
+  0% { transform: translateX(0%); }
+  33% { transform: translateX(-100%);}
+  66% { transform: translateX(-300%);}
+  100% { transform: translateX(0%); }
+}
+
+
+@keyframes cambio {
+  0% { opacity: 0; }
+  45% { opacity: 1; }
+  
+  55% { opacity: 0; }
+  100% { opacity: 0; }
+}
+
+/* ===== SECCIÓN DE INFORMACIÓN ===== */
+section {
+  width: 80%;
+  max-width: 900px;
+  margin: 30px auto;
+  background: rgba(200, 180, 255, 0.15);
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 0 25px rgba(200, 180, 255, 0.5);
+}
+
+section h2 {
+  color: #d1a3ff;
+  margin-bottom: 10px;
+}
+
+section p {
+  line-height: 1.6;
+  font-size: 1.1em;
+  color: black;
+}
+
+/* ===== GALERÍA DE FOTOS ===== */
+.galeria {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.galeria img {
+  width: 200px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 15px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.galeria img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #cfa3ff;
+}
+
+/* ===== VIDEO ===== */
+.video {
+  margin: 40px auto;
+}
+
+video {
+  width: 80%;
+  max-width: 700px;
+  border-radius: 15px;
+  box-shadow: 0 0 25px rgba(200, 180, 255, 0.6);
+}
+
+/* ===== BOTÓN VOLVER ===== */
+.volver {
+  display: inline-block;
+  margin: 40px auto;
+  text-decoration: none;
+  padding: 12px 25px;
+  background: linear-gradient(90deg, #b366ff, #d1a3ff);
+  color: white;
+  border-radius: 50px;
+  box-shadow: 0 0 10px #cfa3ff;
+  transition: background 0.3s, transform 0.3s;
+}
+
+.volver:hover {
+  background: linear-gradient(90deg, #d1a3ff, #f0d6ff);
+  transform: scale(1.1);
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Jisoo - BLACKPINK</h1>
+</header>
+
+<!-- Carrusel de fotos -->
+<div class="carrusel">
+  <img src="jisso2.jpg" alt="Jisoo 1">
+  <img src="jisso3.jpg" alt="Jisoo 2">
+  <img src="jisso4.jpg" alt="Jisoo 3">
+  <img src="jisso5.jpg" alt="Jisoo 4">
+</div>
+
+<!-- Descripción -->
+<section>
+  <h2>Biografía y Logros</h2>
+  <p>
+    Kim Ji-soo, conocida artísticamente como <strong>Jisoo</strong>, nació el 3 de enero de 1995 en Corea del Sur.  
+    Es vocalista y visual del grupo BLACKPINK bajo YG Entertainment.  
+    Debutó el 8 de agosto de 2016 junto a sus compañeras Rosé, Jennie y Lisa.
+  </p>
+  <p>
+    Jisoo es reconocida por su presencia escénica, carisma y versatilidad en la interpretación vocal.  
+    En 2023 debutó como solista con el sencillo <strong>“Flower”</strong>, alcanzando gran éxito internacional.
+  </p>
+  <p><em>Logros destacados:</em>  
+    - Video debut solista más visto en 24 horas para una artista femenina coreana.  
+    - Primera artista femenina de BLACKPINK en entrar al top charts de iTunes en varios países con su solo.  
+    - Embajadora global de Dior y Cartier.
+  </p>
+</section>
+
+<!-- Galería de imágenes -->
+<div class="galeria">
+  <img src="jisso6.jpg" alt="Jisoo Dior">
+  <img src="jisso7.jpg" alt="Jisoo Flower">
+  <img src="jisso8.jpg" alt="Jisoo Performance">
+  <img src="jisso9.jpg" alt="Jisoo BLACKPINK">
+</div>
+
+<!-- Video -->
+<div class="video">
+  <h2>Video musical: Flower</h2>
+  <video controls>
+    <source src="flower.mp4" type="video/mp4">
+    Tu navegador no soporta el video.
+  </video>
+</div>
+
+<!-- Botón para volver al inicio -->
+<a href="kpop2.html" class="volver">← Volver al inicio</a>
+
+</body>
+</html>
